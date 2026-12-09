@@ -1,5 +1,10 @@
 """Demonstration of the ani-presyo package."""
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 from ani_presyo import (
     CommoditySeries, PerishableCrop, RegionalMarketBasket, StapleGrain,
     calculate_markup_pct, format_php, summarize_commodity,

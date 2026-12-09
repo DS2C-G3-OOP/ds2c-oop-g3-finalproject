@@ -8,8 +8,10 @@ version = "0.2.0"
 description = "A small OOP library for analyzing farmgate and retail agricultural prices."
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
-authors = [{name = "DS2C Group 3"}]
+license = "MIT"
+authors = [
+  {name = "DS2C Group 3"},
+]
 
 [tool.setuptools]
 packages = ["ani_presyo"]

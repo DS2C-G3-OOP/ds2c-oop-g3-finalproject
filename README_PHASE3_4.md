@@ -3,7 +3,8 @@
 This file supplements the original README. The original Phase 1 and Phase 2 notebook, README, `.gitignore`, and existing class modules are preserved.
 
 ## Phase 3: Functional implementation
-- `demo.py` demonstrates the existing `ani_presyo` classes and helper functions.
+- `demo.py` demonstrates the existing `ani_presyo` classes and helper functions from the command line.
+- `demo.ipynb` provides a step-by-step interactive presentation of cleaning, price analysis, inheritance, and regional baskets.
 - `tests/test_ani_presyo.py` contains unit tests for cleaning, calculations, inheritance, composition, and utility functions.
 - Run `python demo.py` for the demonstration and `pytest -v` for tests.
 
